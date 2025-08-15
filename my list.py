@@ -1,5 +1,4 @@
-# list_ops.py
-# A clean, beginner-friendly script that prints results
+
 
 def main():
     # Step 1: Create an empty list
@@ -32,3 +31,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
